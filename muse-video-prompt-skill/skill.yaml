@@ -1,0 +1,5 @@
+name: muse-video-prompt-skill
+title: "Muse Video Prompt Workflow"
+category: Work and knowledge
+description: "Prompt engineering workflow for Muse built-in video generation: six-part prompt templates, multi-segment stitching, and frame verification for 30s+ videos."
+include_in_prompt: false
