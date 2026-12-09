@@ -1,0 +1,5 @@
+name: muse-animated-short-film
+title: "Animated Short Film Pipeline"
+category: Work and knowledge
+description: "End-to-end animated short film pipeline on Muse AI: character sheets, story bible, keyframes, mega prompts, video generation, voice-over, and ffmpeg assembly."
+include_in_prompt: false
